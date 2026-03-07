@@ -11,7 +11,7 @@
 
   <!-- Social Badges -->
   <p>
-    <a href="www.linkedin.com/in/abdelrahman-munir">
+    <a href="https://www.linkedin.com/in/abdelrahman-munir/">
       <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
     <a href="abdelrahmanmunir00@gmail.com">
