@@ -50,26 +50,24 @@
 
 <!-- About Me Section -->
 <h2>
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40">
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="50">
   🧑‍💻 About Me
 </h2>
 
 ```yaml
-name: Abdelrahman Mounir
-location: Cairo, Egypt 🇪🇬
+name: Abdelrahman Mohamed Mounir
+location: Banha, Egypt 🇪🇬
 current_job: Full Stack Developer
 education:
   [
     "Computer Science Graduate",
-    "Self-Trained Mobile Developer"
+    "Self-education:Artificial Intelligence Background (ML & DL)",
   ]
 interests:
   [
-    "Mobile Development",
-    "Web Technologies",
-    "UI/UX Design",
-    "Open Source",
-    "Photography"
+    "Cybersecurity",
+    "Security Monitoring",
+    "Full Stack Development",
+    "Artificial Intelligence"
   ]
-current_focus: "Building cross-platform apps with Flutter & React Native"
-fun_fact: "I debug with coffee and good music! ☕🎵"
+fun_fact: "I enjoy solving security problems and building secure systems."
