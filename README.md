@@ -2,7 +2,6 @@
   
   <!-- Animated Header -->
   <a href="https://github.com/Abdelrahman-Mounir">
-    <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="70%"/>
   </a>
 
   <!-- Typing Animation -->
